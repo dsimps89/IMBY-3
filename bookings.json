@@ -1,0 +1,23 @@
+[
+  {
+    "id": "B-7001",
+    "listing": "YN-101",
+    "guest": "Screened Guest A",
+    "days": 14,
+    "status": "Active"
+  },
+  {
+    "id": "B-7002",
+    "listing": "YN-103",
+    "guest": "Screened Guest B",
+    "days": 7,
+    "status": "Review"
+  },
+  {
+    "id": "B-7003",
+    "listing": "YN-102",
+    "guest": "Screened Guest C",
+    "days": 3,
+    "status": "Requested"
+  }
+]

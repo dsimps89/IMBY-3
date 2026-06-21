@@ -1,0 +1,54 @@
+[
+  {
+    "id": "YN-101",
+    "title": "Southside Backyard Pad",
+    "city": "Toronto",
+    "status": "Verified",
+    "capacity": 1,
+    "price": 8,
+    "fee": 4,
+    "occupancy": 26,
+    "risk": "Low",
+    "x": 28,
+    "y": 62
+  },
+  {
+    "id": "YN-102",
+    "title": "Laneway Garden Micro-Stay",
+    "city": "Hamilton",
+    "status": "Review",
+    "capacity": 1,
+    "price": 7,
+    "fee": 4,
+    "occupancy": 18,
+    "risk": "Medium",
+    "x": 54,
+    "y": 47
+  },
+  {
+    "id": "YN-103",
+    "title": "Fenced Suburban Side Yard",
+    "city": "Mississauga",
+    "status": "Verified",
+    "capacity": 2,
+    "price": 8,
+    "fee": 5,
+    "occupancy": 22,
+    "risk": "Low",
+    "x": 68,
+    "y": 71
+  },
+  {
+    "id": "YN-104",
+    "title": "Quiet Rear-Lot Shelter Pad",
+    "city": "London",
+    "status": "Pending",
+    "capacity": 1,
+    "price": 6,
+    "fee": 3,
+    "occupancy": 12,
+    "risk": "Low",
+    "x": 41,
+    "y": 30
+  }
+]

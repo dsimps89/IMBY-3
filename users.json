@@ -1,0 +1,22 @@
+[
+  {
+    "email": "host@yardnest.demo",
+    "role": "host",
+    "name": "Demo Host"
+  },
+  {
+    "email": "tenant@yardnest.demo",
+    "role": "tenant",
+    "name": "Demo Tenant"
+  },
+  {
+    "email": "municipal@yardnest.demo",
+    "role": "municipal",
+    "name": "Municipal User"
+  },
+  {
+    "email": "admin@yardnest.demo",
+    "role": "admin",
+    "name": "Admin User"
+  }
+]
